@@ -5,7 +5,7 @@
 <h1 align="center">Vitaliy Matiyash</h1>
 
 <p align="center">
-  Staff Software Engineer &middot; Platform &amp; Developer Experience &middot; Columbus, OH
+  Staff Artificial Intelligence Operations Engineer &middot; Columbus, OH
 </p>
 
 <p align="center">
@@ -15,18 +15,19 @@
   <a href="https://www.linkedin.com/in/vitaliymatiyash"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn"></a>
 </p>
 
-<h2 align="center">I build the platform the other engineers build on.</h2>
+<h2 align="center">I make complex technology easier to build, use, and understand.</h2>
 
 <p align="center">
-  Ten years in regulated financial systems. I've built the monitoring other teams<br>
-  copied, the shared libraries other domains adopted, and the standards a scrum<br>
-  team now codes against &mdash; including the ones for agentic AI.
+  Ten years in regulated financial systems. Before moving to AI operations I built<br>
+  the monitoring other teams copied, the shared libraries other domains adopted,<br>
+  and the standards a scrum team now codes against &mdash; including the ones for<br>
+  agentic AI.
 </p>
 
 ---
 
 ### Selected work
-*Bread Financial &middot; customer &amp; account domain*
+*Bread Financial*
 
 **Core applications onto Azure**
 
@@ -55,14 +56,17 @@ Java / Spring Boot &middot; Apache Kafka &middot; OAuth2 &middot; REST
 ---
 
 ### What I'm working on now
-*Agentic AI &middot; engineering standards*
+*AI operations &middot; agent skills*
 
-Code production stopped being the bottleneck. Requirement quality, constraints and standards became one.
+In November 2026 I moved from building applications to the operations side, as a Staff Artificial Intelligence Operations Engineer.
 
-I hold a stretch assignment as Engineering Product Lead for agentic AI alongside the staff engineering work: deciding which backlog items are AI-ready and which need a human, setting the minimum a ticket must carry before an agent acts on it, marking the work an agent should never touch, and rewriting the Definition of Done around unit tests, NFRs, documentation and API contracts.
+I work with SRE and operations teams on where AI helps and where a person still has to decide. Right now I'm mostly meeting people and learning how they work before I change anything.
+
+The agent-skills work carries over: write the standard once, and everyone's output gets better. It also feeds the talks &mdash; the skills-library architecture, the KQL assistant, the runbook agent are all this work, generalized.
 
 - `Feb 2026` &mdash; Named AI Product Lead
 - `May 2026` &mdash; Innovator Award, Copilot adoption across engineering and product workflows
+- `Nov 2026` &mdash; Staff Artificial Intelligence Operations Engineer
 - `Ongoing` &mdash; Contributor to an internal AI skills library
 
 ---
@@ -138,6 +142,7 @@ WordPress &middot; G-Suite &middot; Payments &middot; [ucao.us ↗](http://ucao.
 
 | | |
 |---|---|
+| **Staff Artificial Intelligence Operations Engineer** | Bread Financial |
 | **Staff Software Engineer** | Bread Financial |
 | **Senior Application Developer** | Bread Financial |
 | **Software Engineer Consultant** | JPMorgan Chase & Co. |
