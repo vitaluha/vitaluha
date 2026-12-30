@@ -36,9 +36,11 @@ Led the migration of core customer-facing applications to Azure, containerized o
 `−20%` infrastructure cost &middot; `+25%` system reliability &middot; `8,000 → <500` calls / 10 min after tuning
 Azure &middot; Kubernetes / AKS &middot; Docker &middot; Grafana / Prometheus &middot; ServiceNow / CMDB
 
-**APIs customers can serve themselves with**
+**Self-service APIs for customers**
 
-Designed and delivered the REST APIs and self-service features behind customer-facing journeys &mdash; more people finishing the task themselves, fewer of them calling to finish it. The largest was a consent API built from the ground up as tech lead, introducing Kafka to the team's ecosystem for event-driven processing and OAuth2 for a secure partner integration. It now ships in daylight, with a documented rollback plan and validation passing every time.
+Designed and delivered REST APIs and features that let customers finish tasks online instead of calling.
+
+The largest was a consent API, built from scratch with me as tech lead. It brought Kafka to the team for event-driven processing and uses OAuth2 for a secure partner integration. It deploys during the day, with a documented rollback plan and validation checks that pass on each release.
 
 `+15%` customer engagement &middot; `−10%` support cost
 Java / Spring Boot &middot; Apache Kafka &middot; OAuth2 &middot; REST
@@ -149,13 +151,10 @@ WordPress &middot; G-Suite &middot; Payments &middot; [ucao.us ↗](http://ucao.
 | **Full Stack Software Engineer** | Verizon Wireless |
 | **BA, Computer Science** | Hunter College, CUNY |
 
-[Full résumé (PDF) ↓](https://www.vitaliymatiyash.com/resume)
-
 ---
 
 <p align="center">
   <sub>Columbus, Ohio &middot; email is the fastest way to reach me &mdash; I reply inside a day.</sub><br><br>
   <a href="mailto:vmatiyash@gmail.com">vmatiyash@gmail.com</a> &middot;
-  <a href="https://www.linkedin.com/in/vitaliymatiyash">LinkedIn ↗</a> &middot;
-  <a href="https://www.vitaliymatiyash.com/resume">Résumé (PDF) ↓</a>
+  <a href="https://www.linkedin.com/in/vitaliymatiyash">LinkedIn ↗</a>
 </p>
