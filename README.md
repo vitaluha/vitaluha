@@ -60,7 +60,7 @@ Java / Spring Boot &middot; Apache Kafka &middot; OAuth2 &middot; REST
 
 In November 2026 I moved from building applications to the operations side, as a Staff Artificial Intelligence Operations Engineer.
 
-I work with SRE and operations teams on where AI helps and where a person still has to decide. Right now I'm mostly meeting people and learning how they work before I change anything.
+I work across SRE, incident management, change enablement, and the teams who watch the dashboards, on cutting alert noise and putting AI to work in incident response. Right now I'm mostly meeting people and learning how they work before I change anything.
 
 The agent-skills work carries over: write the standard once, and everyone's output gets better. It also feeds the talks &mdash; the skills-library architecture, the KQL assistant, the runbook agent are all this work, generalized.
 
